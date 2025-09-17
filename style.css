@@ -1,0 +1,151 @@
+body{
+    background-color: rgb(80, 80, 170);
+    
+}
+.arith{
+    height: 200px;
+    width: 200px;
+    background-color: white;
+    text-align: center;
+    padding-top: 20px;
+    margin-right: 70px;
+    margin-left:  70px;
+    
+}
+.button{
+    background-color:rgb(234, 136, 152);
+}
+.assin{
+    height: 200px;
+    width: 200px;
+    background-color: white;
+    text-align: center;
+    padding-top: 20px;
+    margin-right: 70px;
+    margin-left:  70px;
+    
+}
+.button2{
+    background-color:rgb(234, 136, 152);
+}
+.logic{
+    height: 200px;
+    width: 200px;
+    background-color: white;
+    text-align: center;
+    padding-top: 20px;
+    margin-right: 70px;
+    margin-left:  70px;
+    }
+.button3{
+    background-color:rgb(234, 136, 152);
+}
+.relation{
+    height: 220px;
+    width: 210px;
+    background-color: white;
+    text-align: center;
+    margin-right: 70px;
+    margin-left:  70px;
+    
+}
+.button4{
+    background-color:rgb(234, 136, 152);
+}
+.condition{
+    height: 200px;
+    width: 200px;
+    background-color: white;
+    text-align: center;
+    padding-top: 20px;
+    margin-right: 70px;
+    margin-left:  70px;
+   
+}
+.button5{
+    background-color:rgb(234, 136, 152);
+}
+.bitwise{
+    height: 200px;
+    width: 200px;
+    background-color: white;
+    text-align: center;
+    padding-top: 20px;
+    margin-right: 70px;
+    margin-left:  70px;
+    
+}
+.button6{
+    background-color:rgb(234, 136, 152);
+}
+.inc{
+    height: 200px;
+    width: 200px;
+    background-color: white;
+    text-align: center;
+    padding-top: 20px;
+    margin-right: 70px;
+    margin-left: 70px;
+    
+}
+.button7{
+    background-color:rgb(234, 136, 152);
+}
+.line1{
+    display: flex;
+    justify-content: center;
+    margin-bottom:  70px;
+}
+.line2{
+    display: flex;
+    justify-content: center;
+}
+.head1{
+    font-size: 50px;
+    text-align: center;
+    padding: 10px 20px;
+}
+.main{
+    background-color: rgb(24, 24, 49);
+    text-align: center;
+}
+.m1{
+    color: rgba(14, 255, 255, 0.895);
+    font-size: 40px;
+    padding-top: 20px;
+    
+}
+.b1{
+    height: 50px;
+    width: 200px;
+    text-align: center;
+    
+}
+.b2{
+    height: 50px;
+    width: 200px;
+    text-align: center;
+    
+}
+.b3{
+    height: 50px;
+    width: 200px;
+    text-align: center;
+    
+}
+.arith1{
+    width: 400px;
+    padding-left: 100px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    background-color: rgb(213, 184, 241);
+    margin-left: 450px;
+}
+.assign1{
+    width: 400px;
+    padding-left: 100px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    background-color: rgb(213, 184, 241);
+    margin-left: 450px;
+}
